@@ -1,0 +1,10 @@
+[
+  "--install --add-users` from a sites folder (dev, test, sandboxes, demos):",
+  "\"` runs a command in the site's container,",
+  "` says what the site is; `--exec \"",
+  "` sets up webship-js with the Budibase step pack; `--run` runs the suite.",
+  "`bash cmd-budibase-project.sh",
+  "`bash cmd-tools-budibase-cli.sh",
+  "`bash cmd-tools-testing.sh",
+  "as a service of a generic DDEV project capped at 3 GB (it peaks at about 2.8 GB; the image is about 3.6 GB on disk), with its data in a volume of the project, at https://"
+]
