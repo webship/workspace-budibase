@@ -1,0 +1,12 @@
+{
+  "--install --add-users` from a sites folder (dev, test, sandboxes, demos):": "--install --add-users` من مجلد مواقع (dev وtest وsandboxes وdemos):",
+  "` says what the site is; `--exec \"": "` يبيّن ماهية الموقع؛ و`--exec \"",
+  "` sets up webship-js with the Budibase step pack; `--run` runs the suite.": "` يُعدّ webship-js مع حزمة خطوات Budibase؛ و`--run` يشغّل مجموعة الاختبارات.",
+  "`bash cmd-budibase-project.sh": "`bash cmd-budibase-project.sh",
+  "`bash cmd-tools-testing.sh": "`bash cmd-tools-testing.sh",
+  "`bash cmd-tools-budibase-cli.sh": "`bash cmd-tools-budibase-cli.sh",
+  "Budibase": "Budibase",
+  "\"` runs a command in the site's container,": "\"` يشغّل أمرًا في حاوية الموقع،",
+  "as a service of a generic DDEV project capped at 3 GB (it peaks at about 2.8 GB; the image is about 3.6 GB on disk), with its data in a volume of the project, at https://": "خدمةً في مشروع DDEV عام بسقف 3 غيغابايت (يبلغ ذروته نحو 2.8 غيغابايت؛ والصورة نحو 3.6 غيغابايت على القرص)، وبياناته في وحدة تخزين للمشروع، على https://",
+  "A builder for Budibase sites (the free self-hosted release) with the default accounts and a test app, and a tool that runs commands in the site's container": "منشئ لمواقع Budibase (الإصدار المجاني المستضاف ذاتيًا) مع الحسابات الافتراضية وتطبيق اختبار، وأداة تشغّل الأوامر في حاوية الموقع"
+}
