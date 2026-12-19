@@ -1,5 +1,9 @@
 # @webship.co/workspace-budibase
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship.co/workspace-budibase) · [GitHub](https://github.com/webship/workspace-budibase) · [Issues](https://github.com/webship/workspace-budibase/issues) · [Changelog](https://github.com/webship/workspace-budibase/blob/1.0.x/CHANGELOG.md) · [Docs](https://webship.co/docs/webship-workspace/1.0.x/plugins/budibase) · [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x)
+<!-- links:end -->
+
 Budibase for the [Webship Workspace](https://github.com/webship/workspace) dashboard: a builder that makes a real site
 of the open-source low-code platform in containers (its free self-hosted release from the official single image
 `budibase/budibase`, at the current release, as a service of the project, with its data in a volume of the project),
@@ -17,7 +21,7 @@ It is made from the reference platform plugin, `@webship.co/workspace-wordpress`
 Keycloak plugin runs its server: a generic project with the platform's official image as a service, behind the
 project's web server; the image bundles its own databases, so the project has none.
 
-## Use it
+## Install
 
 ```bash
 cd ~/workspace
@@ -104,6 +108,18 @@ official single image, and DDEV has no project type for it. The plugin keeps the
 
 No public domain, no hosted service, no paid plan, licence key or trial, and no account anywhere: the site answers
 at `https://<name>.ddev.site` through the container tool's router.
+
+## Users and roles
+
+The accounts the plugin makes on a site, the ones a scenario signs in as, each with its role in Budibase.
+
+| User | Role in Budibase | What they can do |
+| --- | --- | --- |
+| `administrator` | Admin (the first account) | Everything: the workspaces, the users, the settings |
+| `creator` | Creator of the workspace Webship Orders | Builds, sets live and publishes its apps |
+| `appuser` | App user (the Basic role of the apps) | Uses the published apps |
+
+The accounts sign in by email; the addresses, the password, the test app that comes with them and how to add or remove them are under [The default accounts](#the-default-accounts).
 
 ## The commands
 
@@ -260,7 +276,7 @@ against a dashboard with this plugin installed (`webship/workspace/.github/workf
 
 ## Languages
 
-The strings this plugin draws are in `i18n/en.json`, written from the sources by the core's extractor, and translated in `i18n/ar.json`, which the manifest's `translations` ships. On a dashboard drawn in Arabic the plugin's menus, pages and settings labels are in Arabic; an older dashboard shows the English text.
+The strings this plugin draws are in `i18n/en.json`, written from the sources by the core's extractor, and translated in `i18n/ar.json` and `i18n/fr.json`, which the manifest's `translations` ships. On a dashboard drawn in Arabic or French the plugin's menus, pages and settings labels are in that language; an older dashboard shows the English text.
 
 After changing a text a person reads, run `WORKSPACE_APP=<core>/core/workspace-app npm run i18n` and add its translation to each catalog: `npm test` fails on a string that is not in the catalogs.
 
