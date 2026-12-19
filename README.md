@@ -1,7 +1,7 @@
 # @webship.co/workspace-budibase
 
 <!-- links:start -->
-**Links:** [npm](https://www.npmjs.com/package/@webship.co/workspace-budibase) · [GitHub](https://github.com/webship/workspace-budibase) · [Issues](https://github.com/webship/workspace-budibase/issues) · [Changelog](https://github.com/webship/workspace-budibase/blob/1.0.x/CHANGELOG.md) · [Docs](https://webship.co/docs/webship-workspace/1.0.x/plugins/budibase) · [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x)
+**Links:** [npm](https://www.npmjs.com/package/@webship.co/workspace-budibase) · [GitHub](https://github.com/webship/workspace-budibase) · [Issues](https://github.com/webship/workspace-budibase/issues) · [Releases](https://github.com/webship/workspace-budibase/releases) · [Docs](https://webship.co/docs/webship-workspace/1.0.x/plugins/budibase) · [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x)
 <!-- links:end -->
 
 Budibase for the [Webship Workspace](https://github.com/webship/workspace) dashboard: a builder that makes a real site
